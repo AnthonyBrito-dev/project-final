@@ -1,0 +1,17 @@
+a {
+    text-decoration: none;
+    background-color: black;
+    box-shadow: 3px 3px 5px gray;
+    @include fondo-gradiente;
+    padding: 10px 30px;
+    border-radius: 16px;
+}
+
+a:hover {
+    color: white;
+    -webkit-text-fill-color: black;
+    background-clip: border-box;
+    background-color: $gradiente-title;
+    transition: transform 0.6s ease;
+    transform: scale(1.1);
+}

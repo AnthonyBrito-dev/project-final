@@ -1,0 +1,15 @@
+main.aviso-legal {
+    margin-top: 10%;
+
+    @include breakpoint(tablet) {
+        margin: 10% 7% 0 7%;
+    }
+
+    h1, h2 {
+        margin-bottom: 3%;
+    }
+
+    p {
+        margin-bottom: 10%;
+    }
+}

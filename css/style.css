@@ -1,0 +1,1342 @@
+/*---COLORS---*/
+@import url(https://fonts.googleapis.com/css?family=Roboto:400,700);
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  background-color: black;
+  box-shadow: 3px 3px 5px gray;
+  background: linear-gradient(to right, #D3ED14, #15E2B6);
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  padding: 10px 30px;
+  border-radius: 16px;
+}
+
+a:hover {
+  color: white;
+  -webkit-text-fill-color: black;
+  background-clip: border-box;
+  background-color: linear-gradient(to right, #D3ED14, #15E2B6);
+  transition: transform 0.6s ease;
+  transform: scale(1.1);
+}
+
+h1, h2, h3 {
+  background: linear-gradient(to right, #D3ED14, #15E2B6);
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-size: 36px;
+}
+@media (min-width: 768px) {
+  h1 {
+    font-size: 42px;
+  }
+}
+@media (min-width: 1441px) {
+  h1 {
+    font-size: 72px;
+  }
+}
+
+h2 {
+  font-size: 30px;
+}
+@media (min-width: 768px) {
+  h2 {
+    font-size: 36px;
+  }
+}
+@media (min-width: 1441px) {
+  h2 {
+    font-size: 58px;
+  }
+}
+
+h3 {
+  font-size: 22px;
+}
+@media (min-width: 768px) {
+  h3 {
+    font-size: 30px;
+  }
+}
+@media (min-width: 1441px) {
+  h3 {
+    font-size: 40px;
+  }
+}
+
+p {
+  font-size: 16px;
+}
+@media (min-width: 768px) {
+  p {
+    font-size: 18px;
+  }
+}
+@media (min-width: 1441px) {
+  p {
+    font-size: 22px;
+  }
+}
+
+main {
+  padding: 0px 5%;
+}
+
+footer {
+  border: 1px solid white;
+  padding: 32px 24px;
+  text-align: center;
+}
+footer a {
+  box-shadow: none;
+  border-radius: 0%;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  background-color: rgb(29, 29, 29);
+  width: 100%;
+  padding: 16px;
+  align-items: center;
+}
+@media (min-width: 768px) {
+  header {
+    padding: 16px 10%;
+  }
+}
+header img {
+  height: 100%;
+  width: 100px;
+}
+header svg {
+  fill: white;
+}
+header nav {
+  display: flex;
+}
+@media (min-width: 1025px) {
+  header nav label {
+    display: none;
+  }
+}
+header nav .menu-hamburguesa {
+  display: none;
+}
+header nav .menu-hamburguesa:checked + ul {
+  display: flex;
+}
+header nav ul {
+  display: none;
+  list-style: none;
+  opacity: 0.8;
+  margin-left: -70px;
+  position: absolute;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: rgb(29, 29, 29);
+  overflow: hidden;
+  text-align: center;
+  top: 69px;
+  gap: 10px;
+}
+@media (min-width: 1025px) {
+  header nav ul {
+    position: static;
+    display: flex;
+    width: auto;
+    flex-direction: row;
+  }
+}
+header nav ul li {
+  padding: 12px 9px;
+}
+header nav ul li a {
+  padding: 8px;
+  text-decoration: none;
+  -webkit-text-fill-color: white;
+  background-clip: border-box;
+  background-image: linear-gradient(transparent, transparent);
+  box-shadow: none;
+}
+header nav ul li a:focus {
+  background: linear-gradient(to right, #D3ED14, #15E2B6);
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+header nav ul li a:hover {
+  background: linear-gradient(to right, #D3ED14, #15E2B6);
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/*--- Opcion de escritorio para desaparecer menu hamburguesa --- 
+
+@media (min-width: 800px) {
+
+    label {                          //este label va en el nav
+        display: none;
+    }
+
+    ul {                             //esto va en el ul
+        position: static;
+        width: auto;
+        height: auto;
+        flex-direction: row;
+    }
+}
+
+*/
+main.index-page .hero {
+  margin-bottom: 50px;
+}
+@media (min-width: 768px) {
+  main.index-page .hero {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    grid-template-rows: repeat(8, 50px);
+  }
+}
+@media (min-width: 1441px) {
+  main.index-page .hero {
+    padding-top: 80px;
+    padding-bottom: 40px;
+    display: block;
+  }
+}
+@media (min-width: 320px) {
+  main.index-page .hero img.img-mobile {
+    width: 100%;
+    top: 0;
+  }
+}
+@media (min-width: 768px) {
+  main.index-page .hero img.img-mobile {
+    display: none;
+  }
+}
+@media (min-width: 1441px) {
+  main.index-page .hero img.img-mobile {
+    display: none;
+  }
+}
+@media (min-width: 320px) {
+  main.index-page .hero img.img-desktop {
+    display: none;
+  }
+}
+@media (min-width: 768px) {
+  main.index-page .hero img.img-desktop {
+    display: grid;
+    max-width: 400px;
+    grid-column: 5/span 2;
+    grid-row: 1/span 3;
+    max-width: 25em;
+  }
+}
+@media (min-width: 1441px) {
+  main.index-page .hero img.img-desktop {
+    display: flex;
+    position: absolute;
+    max-width: 600px;
+    top: 7%;
+    left: 50%;
+  }
+}
+main.index-page .hero h1 {
+  margin-top: 0px;
+  margin-bottom: 10px;
+}
+@media (min-width: 768px) {
+  main.index-page .hero h1 {
+    display: grid;
+    grid-column: 1/span 5;
+    grid-row: 2/span 3;
+    max-width: 500px;
+  }
+}
+@media (min-width: 1441px) {
+  main.index-page .hero h1 {
+    max-width: 60%;
+    display: flex;
+  }
+}
+main.index-page .hero p {
+  margin-bottom: 30px;
+}
+@media (min-width: 768px) {
+  main.index-page .hero p {
+    display: grid;
+    padding-top: 20px;
+    grid-column: 1/span 5;
+    grid-row: 4/span 2;
+    max-width: 500px;
+  }
+}
+@media (min-width: 1441px) {
+  main.index-page .hero p {
+    max-width: 50%;
+    margin-bottom: 80px;
+    display: flex;
+  }
+}
+@media (min-width: 768px) {
+  main.index-page .hero .saber-mas {
+    display: grid;
+    grid-column: 1/span 2;
+    grid-row: 7/span 1;
+  }
+}
+@media (min-width: 1441px) {
+  main.index-page .hero .saber-mas {
+    display: inline;
+  }
+}
+main.index-page .hero .saber-mas:hover {
+  padding: 14px 34px;
+  transition: padding 0.3s ease;
+}
+main.index-page section.quienes-somos {
+  border-top: 1px solid white;
+  padding-top: 40px;
+  margin-bottom: 50px;
+}
+@media (min-width: 768px) {
+  main.index-page section.quienes-somos {
+    padding-left: 130px;
+    padding-right: 130px;
+    text-align: center;
+  }
+}
+@media (min-width: 1441px) {
+  main.index-page section.quienes-somos {
+    padding-left: 330px;
+    padding-right: 330px;
+    text-align: center;
+  }
+}
+main.index-page section.quienes-somos h2 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+main.index-page section.quienes-somos p {
+  margin-bottom: 30px;
+}
+main.index-page section.quienes-somos .enlace-quienes-somos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+main.index-page section.quienes-somos .enlace-quienes-somos a:hover {
+  transition: transform 0.6s ease;
+  transform: scale(1.1);
+}
+main.index-page .ultimos-cursos {
+  border-top: 1px solid white;
+  padding-top: 40px;
+  margin-bottom: 50px;
+}
+@media (min-width: 768px) {
+  main.index-page .ultimos-cursos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: 1fr 8fr;
+    gap: 0px 30px;
+  }
+}
+@media (min-width: 1441px) {
+  main.index-page .ultimos-cursos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: 2fr 8fr 1fr;
+    gap: 0px 60px;
+  }
+}
+main.index-page .ultimos-cursos h2 {
+  text-align: center;
+}
+@media (min-width: 768px) {
+  main.index-page .ultimos-cursos h2 {
+    grid-row: 1/span 1;
+    grid-column: 1/span 2;
+  }
+}
+main.index-page .ultimos-cursos article:last-of-type {
+  padding-top: 60px;
+}
+@media (min-width: 768px) {
+  main.index-page .ultimos-cursos article:last-of-type {
+    padding-top: 0px;
+  }
+}
+main.index-page .ultimos-cursos article {
+  margin: 30px 0px;
+}
+@media (min-width: 768px) {
+  main.index-page .ultimos-cursos article {
+    grid-row: 2;
+    margin: 0;
+  }
+}
+@media (min-width: 1441px) {
+  main.index-page .ultimos-cursos article {
+    grid-row: 2;
+  }
+}
+main.index-page .ultimos-cursos article * {
+  margin-bottom: 20px;
+}
+main.index-page .ultimos-cursos article h3 {
+  text-align: center;
+}
+main.index-page .ultimos-cursos article img {
+  width: 100%;
+  max-height: 150px;
+  margin-bottom: 0px;
+  max-width: 400px;
+}
+@media (min-width: 450px) {
+  main.index-page .ultimos-cursos article img {
+    width: 90%;
+  }
+}
+@media (min-width: 768px) {
+  main.index-page .ultimos-cursos article img {
+    width: 100%;
+    max-width: 100%;
+    max-height: 28%;
+  }
+}
+@media (min-width: 1441px) {
+  main.index-page .ultimos-cursos article img {
+    max-height: 280px;
+    height: 280px;
+  }
+}
+main.index-page .ultimos-cursos article p {
+  margin-bottom: 40px;
+}
+@media (min-width: 768px) {
+  main.index-page .ultimos-cursos div {
+    text-align: center;
+    margin-top: -60px;
+  }
+}
+@media (min-width: 1441px) {
+  main.index-page .ultimos-cursos div {
+    margin-top: 30px;
+  }
+}
+main.index-page .ultimos-cursos div a:hover {
+  padding: 14px 36px;
+  transition: padding 0.3s ease;
+}
+main.index-page .noticias {
+  border-top: 1px solid white;
+  padding-top: 40px;
+  margin-bottom: 50px;
+}
+@media (min-width: 768px) {
+  main.index-page .noticias {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 0.3fr 2fr;
+  }
+}
+main.index-page .noticias h2 {
+  text-align: center;
+  grid-column: 1/span 2;
+}
+main.index-page .noticias article:first-child {
+  margin-top: 10px;
+}
+@media (min-width: 768px) {
+  main.index-page .noticias article:first-child {
+    margin-top: 50px;
+  }
+}
+main.index-page .noticias article {
+  margin: 60px 19px;
+  display: grid;
+  grid-template-columns: 40px 1fr;
+  grid-template-rows: 70px 1fr 80px;
+  align-items: center;
+  gap: 10px;
+}
+@media (min-width: 768px) {
+  main.index-page .noticias article {
+    grid-row: 2;
+  }
+}
+main.index-page .noticias article svg {
+  fill: url(#Gradient1);
+  grid-column: 1/span 1;
+}
+main.index-page .noticias article .stop1 {
+  stop-color: #D3ED14;
+}
+main.index-page .noticias article .stop2 {
+  stop-color: #15E2B6;
+}
+main.index-page .noticias article * {
+  margin-bottom: 10px;
+}
+main.index-page .noticias article h3 {
+  grid-column: 2/span 1;
+}
+@media (min-width: 768px) {
+  main.index-page .noticias article h3 {
+    font-size: 22px;
+  }
+}
+@media (min-width: 1441px) {
+  main.index-page .noticias article h3 {
+    font-size: 32px;
+  }
+}
+main.index-page .noticias article p {
+  grid-row: 2/span 1;
+  grid-column: 1/span 2;
+}
+main.index-page .noticias article a {
+  max-width: max-content;
+  grid-row: 3/span 1;
+  grid-column: 1/span 2;
+}
+
+main.quienes-somos {
+  margin: 0px 4vh;
+}
+main.quienes-somos section.titulo {
+  margin-top: 8%;
+}
+main.quienes-somos section.titulo h1 {
+  margin-bottom: 5%;
+  text-align: center;
+}
+main.quienes-somos section.titulo p {
+  text-align: center;
+  margin: 0px 5%;
+}
+@media (min-width: 1441px) {
+  main.quienes-somos section.titulo p {
+    margin: 0px 20%;
+  }
+}
+main.quienes-somos section.titulo figure {
+  text-align: center;
+}
+main.quienes-somos section.titulo figure img {
+  margin-top: -6%;
+  max-width: 100%;
+}
+@media (min-width: 1441px) {
+  main.quienes-somos section.titulo figure img {
+    display: none;
+  }
+}
+main.quienes-somos section.titulo img.desktop {
+  display: none;
+}
+@media (min-width: 1441px) {
+  main.quienes-somos section.titulo img.desktop {
+    display: block;
+    margin-bottom: 3%;
+    width: 100%;
+  }
+}
+main.quienes-somos section.profesores {
+  border-top: 1px solid white;
+  padding-top: 40px;
+  margin-bottom: 50px;
+}
+main.quienes-somos section.profesores h2 {
+  margin-bottom: 10%;
+}
+@media (min-width: 768px) {
+  main.quienes-somos section.profesores h2 {
+    text-align: center;
+  }
+}
+@media (min-width: 768px) {
+  main.quienes-somos section.profesores .articulos-profesores {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 0px 5%;
+  }
+}
+main.quienes-somos section.profesores .articulos-profesores article {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  grid-template-rows: 1fr 1.5fr;
+  align-items: center;
+  margin-bottom: 50px;
+}
+main.quienes-somos section.profesores .articulos-profesores article h3 {
+  justify-content: center;
+  align-items: center;
+  grid-row: 1/span 1;
+  grid-column: 2/span 1;
+  max-width: 100%;
+}
+main.quienes-somos section.profesores .articulos-profesores article img {
+  width: 80%;
+  border-radius: 100%;
+  grid-row: 1/span 1;
+  grid-column: 1/span 1;
+}
+main.quienes-somos section.profesores .articulos-profesores article p {
+  grid-column: 1/span 2;
+  grid-row: 2;
+}
+
+@media (min-width: 768px) {
+  main.cursos {
+    margin-left: 2em;
+    margin-right: 2em;
+  }
+}
+@media (min-width: 1025px) {
+  main.cursos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: 1fr 3fr;
+    gap: 3em;
+    margin-left: 1em;
+    margin-right: 1em;
+  }
+}
+main.cursos h1 {
+  margin: 1.5em 0px;
+  text-align: center;
+}
+@media (min-width: 1025px) {
+  main.cursos h1 {
+    grid-column: 1/span 2;
+    grid-row: 1/span 1;
+  }
+}
+main.cursos article {
+  margin-bottom: 2em;
+  padding-bottom: 3em;
+  border-bottom: 1px solid white;
+}
+@media (min-width: 768px) {
+  main.cursos article {
+    margin-bottom: 4em;
+    padding-bottom: 5em;
+  }
+}
+@media (min-width: 1025px) {
+  main.cursos article {
+    border-bottom: none;
+    margin-bottom: 4em;
+    padding-bottom: 0;
+    display: grid;
+    grid-template-rows: 1fr auto auto auto;
+  }
+}
+main.cursos article h2 {
+  margin-bottom: 1em;
+}
+@media (min-width: 1025px) {
+  main.cursos article h2 {
+    text-align: center;
+    align-items: center;
+  }
+}
+main.cursos article img {
+  margin-bottom: 1em;
+  width: 100%;
+}
+main.cursos article p {
+  margin-bottom: 2em;
+}
+@media (min-width: 1025px) {
+  main.cursos article div {
+    text-align: center;
+  }
+}
+@media (min-width: 1025px) {
+  main.cursos article div a {
+    max-width: max-content;
+  }
+}
+@media (min-width: 1025px) {
+  main.cursos article a {
+    max-width: max-content;
+  }
+}
+main.cursos article:last-of-type {
+  border-bottom: none;
+}
+@media (min-width: 1025px) {
+  main.cursos article:last-of-type {
+    grid-column: 2/span 1;
+    grid-row: 2/span 1;
+  }
+}
+@media (min-width: 1025px) {
+  main.cursos article:first-of-type {
+    grid-row: 2/span 1;
+    grid-column: 1/span 1;
+  }
+}
+
+@media (min-width: 768px) {
+  main.blog {
+    margin-left: 2em;
+    margin-right: 2em;
+  }
+}
+@media (min-width: 1025px) {
+  main.blog {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: 1fr 3fr;
+    gap: 3em;
+    margin-left: 1em;
+    margin-right: 1em;
+  }
+}
+main.blog h1 {
+  margin: 1.5em 0px;
+  text-align: center;
+}
+@media (min-width: 1025px) {
+  main.blog h1 {
+    grid-column: 1/span 2;
+    grid-row: 1/span 1;
+  }
+}
+main.blog article {
+  margin-bottom: 2em;
+  padding-bottom: 3em;
+  border-bottom: 1px solid white;
+}
+@media (min-width: 768px) {
+  main.blog article {
+    margin-bottom: 4em;
+    padding-bottom: 5em;
+  }
+}
+@media (min-width: 1025px) {
+  main.blog article {
+    border: 2px solid white;
+    border-radius: 16px;
+    margin-bottom: 4em;
+    padding-bottom: 2em;
+    display: grid;
+    grid-template-rows: 0.7fr auto auto auto;
+    box-shadow: 0px 0px 15px gray;
+  }
+}
+main.blog article h2 {
+  margin-bottom: 1em;
+}
+@media (min-width: 1025px) {
+  main.blog article h2 {
+    text-align: center;
+    align-items: center;
+  }
+}
+main.blog article img {
+  margin-bottom: 1em;
+  width: 100%;
+}
+@media (min-width: 1025px) {
+  main.blog article img {
+    max-height: 210px;
+  }
+}
+@media (min-width: 1441px) {
+  main.blog article img {
+    max-height: 330px;
+    margin: 1em;
+    max-width: 95%;
+  }
+}
+main.blog article p {
+  margin-bottom: 2em;
+}
+@media (min-width: 768px) {
+  main.blog article p {
+    padding-left: 3em;
+    padding-right: 3em;
+  }
+}
+@media (min-width: 768px) {
+  main.blog article div {
+    text-align: center;
+  }
+}
+@media (min-width: 1025px) {
+  main.blog article div a {
+    max-width: max-content;
+  }
+}
+@media (min-width: 1025px) {
+  main.blog article a {
+    max-width: max-content;
+  }
+}
+main.blog article:last-of-type {
+  border-bottom: none;
+}
+@media (min-width: 1025px) {
+  main.blog article:last-of-type {
+    grid-column: 2/span 1;
+    grid-row: 2/span 1;
+    border-bottom: 2px solid white;
+  }
+}
+@media (min-width: 1025px) {
+  main.blog article:first-of-type {
+    grid-row: 2/span 1;
+    grid-column: 1/span 1;
+  }
+}
+
+main.registro {
+  padding-bottom: 10%;
+  padding-top: 10%;
+}
+main.registro h1 {
+  margin-bottom: 10%;
+}
+@media (min-width: 768px) {
+  main.registro h1 {
+    text-align: center;
+  }
+}
+@media (min-width: 768px) {
+  main.registro form {
+    margin-left: 13%;
+    margin-right: 13%;
+    border: 2px solid white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0px 0px 15px gray;
+  }
+}
+@media (min-width: 1025px) {
+  main.registro form {
+    margin-left: 20%;
+    margin-right: 20%;
+    border: 2px solid white;
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0px 0px 15px gray;
+  }
+}
+main.registro form p {
+  margin-bottom: 8%;
+  display: flex;
+  flex-direction: column;
+}
+main.registro form p label {
+  color: rgb(236, 236, 236);
+  font-size: 18px;
+}
+main.registro form p input {
+  background-color: transparent;
+  border-style: none;
+  border-bottom: 1px solid white;
+  padding: 3px;
+  color: rgb(178, 178, 178);
+}
+main.registro form p textarea {
+  background-color: transparent;
+  color: white;
+  padding: 2%;
+}
+main.registro form p ::placeholder {
+  color: rgb(178, 178, 178);
+}
+main.registro form .buttons-form {
+  display: flex;
+  justify-content: space-between;
+}
+main.registro form button {
+  text-decoration: none;
+  background: linear-gradient(to right, #D3ED14, #15E2B6);
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  padding: 10px 30px;
+  border-radius: 16px;
+}
+main.registro form button:hover {
+  text-decoration: none;
+  color: black;
+  background: linear-gradient(to right, #D3ED14, #15E2B6);
+  -webkit-text-fill-color: black;
+  padding: 10px 30px;
+  border-radius: 16px;
+  cursor: pointer;
+}
+main.registro form #rs {
+  text-decoration: none;
+  background: linear-gradient(to right, #D3ED14, #15E2B6);
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  padding: 10px 30px;
+  border-radius: 16px;
+}
+main.registro form #rs:hover {
+  text-decoration: none;
+  color: black;
+  background: linear-gradient(to right, #D3ED14, #15E2B6);
+  -webkit-text-fill-color: black;
+  padding: 10px 30px;
+  border-radius: 16px;
+  cursor: pointer;
+}
+
+main.login {
+  padding-bottom: 10%;
+  padding-top: 10%;
+  margin-bottom: 57%;
+}
+@media (min-width: 768px) {
+  main.login {
+    margin-bottom: 0;
+  }
+}
+main.login h1 {
+  margin-bottom: 10%;
+}
+@media (min-width: 768px) {
+  main.login h1 {
+    text-align: center;
+  }
+}
+@media (min-width: 768px) {
+  main.login form {
+    margin-left: 13%;
+    margin-right: 13%;
+    border: 2px solid white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0px 0px 15px gray;
+  }
+}
+@media (min-width: 1025px) {
+  main.login form {
+    margin-left: 20%;
+    margin-right: 20%;
+    border: 2px solid white;
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0px 0px 15px gray;
+  }
+}
+main.login form p {
+  margin-bottom: 8%;
+  display: flex;
+  flex-direction: column;
+}
+main.login form p label {
+  color: rgb(236, 236, 236);
+  font-size: 18px;
+}
+main.login form p input {
+  background-color: transparent;
+  border-style: none;
+  border-bottom: 1px solid white;
+  padding: 3px;
+  color: rgb(178, 178, 178);
+}
+main.login form p ::placeholder {
+  color: rgb(178, 178, 178);
+}
+main.login form .buttons-send {
+  display: flex;
+  justify-content: space-between;
+}
+main.login form button {
+  text-decoration: none;
+  background: linear-gradient(to right, #D3ED14, #15E2B6);
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  padding: 10px 30px;
+  border-radius: 16px;
+}
+main.login form button:hover {
+  text-decoration: none;
+  color: black;
+  background: linear-gradient(to right, #D3ED14, #15E2B6);
+  -webkit-text-fill-color: black;
+  padding: 10px 30px;
+  border-radius: 16px;
+  cursor: pointer;
+}
+main.login form #rs {
+  text-decoration: none;
+  background: linear-gradient(to right, #D3ED14, #15E2B6);
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  padding: 10px 30px;
+  border-radius: 16px;
+}
+main.login form #rs:hover {
+  text-decoration: none;
+  color: black;
+  background: linear-gradient(to right, #D3ED14, #15E2B6);
+  -webkit-text-fill-color: black;
+  padding: 10px 30px;
+  border-radius: 16px;
+  cursor: pointer;
+}
+
+main.contacto {
+  padding-bottom: 10%;
+  padding-top: 10%;
+}
+main.contacto div {
+  text-align: center;
+}
+main.contacto div h1 {
+  margin-bottom: 5%;
+}
+@media (min-width: 768px) {
+  main.contacto div h1 {
+    text-align: center;
+  }
+}
+main.contacto div p {
+  margin-bottom: 10%;
+}
+@media (min-width: 768px) {
+  main.contacto div p {
+    margin: 7% 20%;
+    text-align: center;
+  }
+}
+main.contacto section.star-form {
+  margin-bottom: 10%;
+}
+@media (min-width: 768px) {
+  main.contacto section.star-form form {
+    margin-left: 13%;
+    margin-right: 13%;
+    border: 2px solid white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0px 0px 15px gray;
+  }
+}
+@media (min-width: 1025px) {
+  main.contacto section.star-form form {
+    margin-left: 20%;
+    margin-right: 20%;
+    border: 2px solid white;
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0px 0px 15px gray;
+  }
+}
+main.contacto section.star-form form p {
+  margin-bottom: 8%;
+  display: flex;
+  flex-direction: column;
+}
+main.contacto section.star-form form p label {
+  color: rgb(236, 236, 236);
+  font-size: 18px;
+}
+main.contacto section.star-form form p input {
+  background-color: transparent;
+  border-style: none;
+  border-bottom: 1px solid white;
+  padding: 3px;
+  color: rgb(178, 178, 178);
+}
+main.contacto section.star-form form p textarea {
+  background-color: transparent;
+  color: white;
+  padding: 2%;
+}
+main.contacto section.star-form form p ::placeholder {
+  color: rgb(178, 178, 178);
+}
+main.contacto section.star-form form .buttons-form {
+  display: flex;
+  justify-content: space-between;
+}
+main.contacto section.star-form form button {
+  text-decoration: none;
+  background: linear-gradient(to right, #D3ED14, #15E2B6);
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  padding: 10px 30px;
+  border-radius: 16px;
+}
+main.contacto section.star-form form button:hover {
+  text-decoration: none;
+  color: black;
+  background: linear-gradient(to right, #D3ED14, #15E2B6);
+  -webkit-text-fill-color: black;
+  padding: 10px 30px;
+  border-radius: 16px;
+  cursor: pointer;
+}
+main.contacto section.star-form form #rs {
+  text-decoration: none;
+  background: linear-gradient(to right, #D3ED14, #15E2B6);
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  padding: 10px 30px;
+  border-radius: 16px;
+}
+main.contacto section.star-form form #rs:hover {
+  text-decoration: none;
+  color: black;
+  background: linear-gradient(to right, #D3ED14, #15E2B6);
+  -webkit-text-fill-color: black;
+  padding: 10px 30px;
+  border-radius: 16px;
+  cursor: pointer;
+}
+main.contacto section.ubication {
+  text-align: center;
+}
+main.contacto section.ubication h2 {
+  margin-bottom: 3%;
+}
+main.contacto section.ubication iframe {
+  max-width: 100%;
+}
+
+main.aviso-legal {
+  margin-top: 10%;
+}
+@media (min-width: 768px) {
+  main.aviso-legal {
+    margin: 10% 7% 0 7%;
+  }
+}
+main.aviso-legal h1, main.aviso-legal h2 {
+  margin-bottom: 3%;
+}
+main.aviso-legal p {
+  margin-bottom: 10%;
+}
+
+main.curso-dev-fullstack section.hero-dev-fullstack {
+  margin-top: 10%;
+  margin-bottom: 10%;
+  text-align: center;
+}
+@media (min-width: 768px) {
+  main.curso-dev-fullstack section.hero-dev-fullstack {
+    background-image: url("../../img/cursos/Full-Stack/principal_fullstack.webp");
+    background-repeat: no-repeat;
+    background-size: 50%;
+    background-position: top right;
+    text-align: start;
+  }
+}
+@media (min-width: 1025px) {
+  main.curso-dev-fullstack section.hero-dev-fullstack {
+    margin-left: 9%;
+    margin-right: 9%;
+  }
+}
+main.curso-dev-fullstack section.hero-dev-fullstack p, main.curso-dev-fullstack section.hero-dev-fullstack img, main.curso-dev-fullstack section.hero-dev-fullstack a, main.curso-dev-fullstack section.hero-dev-fullstack h1 {
+  margin-bottom: 15px;
+}
+@media (min-width: 768px) {
+  main.curso-dev-fullstack section.hero-dev-fullstack p, main.curso-dev-fullstack section.hero-dev-fullstack img, main.curso-dev-fullstack section.hero-dev-fullstack a, main.curso-dev-fullstack section.hero-dev-fullstack h1 {
+    max-width: 45%;
+    margin-bottom: 20px;
+  }
+}
+main.curso-dev-fullstack section.hero-dev-fullstack img {
+  width: 80%;
+}
+@media (min-width: 768px) {
+  main.curso-dev-fullstack section.hero-dev-fullstack img {
+    display: none;
+  }
+}
+main.curso-dev-fullstack section.content-dev-fullstack {
+  margin-bottom: 7%;
+}
+@media (min-width: 1025px) {
+  main.curso-dev-fullstack section.content-dev-fullstack {
+    margin-left: 9%;
+    margin-right: 9%;
+  }
+}
+main.curso-dev-fullstack section.content-dev-fullstack p {
+  margin-bottom: 10px;
+}
+
+main.curso-ciberseguridad section.hero-ciberseguridad {
+  margin-top: 10%;
+  margin-bottom: 10%;
+  text-align: center;
+}
+@media (min-width: 768px) {
+  main.curso-ciberseguridad section.hero-ciberseguridad {
+    background-image: url("../../img/cursos/ciberseguridad/ciberseguridad-tablet.jpg");
+    background-repeat: no-repeat;
+    background-size: 43% 100%;
+    background-position: top right;
+    text-align: start;
+    margin-bottom: 7%;
+  }
+}
+@media (min-width: 1025px) {
+  main.curso-ciberseguridad section.hero-ciberseguridad {
+    margin-left: 9%;
+    margin-right: 9%;
+  }
+}
+main.curso-ciberseguridad section.hero-ciberseguridad img, main.curso-ciberseguridad section.hero-ciberseguridad a, main.curso-ciberseguridad section.hero-ciberseguridad h1 {
+  margin-bottom: 15px;
+}
+@media (min-width: 768px) {
+  main.curso-ciberseguridad section.hero-ciberseguridad img, main.curso-ciberseguridad section.hero-ciberseguridad a, main.curso-ciberseguridad section.hero-ciberseguridad h1 {
+    max-width: 60%;
+    margin-bottom: 20px;
+  }
+}
+main.curso-ciberseguridad section.hero-ciberseguridad p {
+  margin-bottom: 20px;
+}
+@media (min-width: 768px) {
+  main.curso-ciberseguridad section.hero-ciberseguridad p {
+    max-width: 50%;
+  }
+}
+main.curso-ciberseguridad section.hero-ciberseguridad img {
+  width: 80%;
+}
+@media (min-width: 768px) {
+  main.curso-ciberseguridad section.hero-ciberseguridad img {
+    display: none;
+  }
+}
+main.curso-ciberseguridad section.content-ciberseguridad {
+  margin-bottom: 7%;
+}
+@media (min-width: 1025px) {
+  main.curso-ciberseguridad section.content-ciberseguridad {
+    margin-left: 9%;
+    margin-right: 9%;
+  }
+}
+main.curso-ciberseguridad section.content-ciberseguridad p {
+  margin-bottom: 10px;
+}
+
+main.blog-backend {
+  text-align: center;
+  margin-bottom: 5%;
+  margin-top: 5%;
+}
+@media (min-width: 1025px) {
+  main.blog-backend {
+    margin-left: 8%;
+    margin-right: 8%;
+  }
+}
+main.blog-backend h1, main.blog-backend img, main.blog-backend p {
+  margin-bottom: 15px;
+}
+@media (min-width: 1025px) {
+  main.blog-backend h1, main.blog-backend img, main.blog-backend p {
+    margin-bottom: 25px;
+  }
+}
+main.blog-backend p {
+  text-align: start;
+}
+main.blog-backend img {
+  width: 80%;
+}
+@media (min-width: 1025px) {
+  main.blog-backend img {
+    width: 60%;
+  }
+}
+
+main.blog-python {
+  text-align: center;
+  margin-bottom: 5%;
+  margin-top: 5%;
+}
+@media (min-width: 1025px) {
+  main.blog-python {
+    margin-left: 8%;
+    margin-right: 8%;
+  }
+}
+main.blog-python h1, main.blog-python h2, main.blog-python img, main.blog-python p {
+  margin-bottom: 15px;
+}
+@media (min-width: 1025px) {
+  main.blog-python h1, main.blog-python h2, main.blog-python img, main.blog-python p {
+    margin-bottom: 25px;
+  }
+}
+main.blog-python p {
+  text-align: start;
+}
+main.blog-python img {
+  width: 80%;
+}
+@media (min-width: 1025px) {
+  main.blog-python img {
+    width: 60%;
+  }
+}
+main.blog-python section.hero-blog-python {
+  margin-bottom: 10%;
+}
+@media (min-width: 768px) {
+  main.blog-python section.hero-blog-python {
+    margin-bottom: 5%;
+    padding-left: 7%;
+    padding-right: 7%;
+  }
+}
+@media (min-width: 768px) {
+  main.blog-python section.content-blog-python {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+  }
+}
+
+html * {
+  font-family: "Roboto Slab", serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  overflow-x: hidden;
+  overflow-y: auto;
+  color: white;
+  background-image: linear-gradient(to right, black, rgb(72, 72, 72));
+}
+
+/*# sourceMappingURL=style.css.map */

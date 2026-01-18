@@ -1,0 +1,46 @@
+@mixin breakpoint($point) {
+  @if $point == largedesktop {
+    @media (min-width: 1441px) {
+      @content;
+    }
+  }
+  @if $point == desktop {
+    @media (min-width: 1025px) {
+      @content;
+    }
+  } @else if $point == tablet {
+    @media (min-width: 768px) {
+      @content;
+    }
+  } @else if $point == largemobile {
+    @media (min-width: 450px) {
+      @content;
+    }
+  } @else if $point == mobile {
+    @media (min-width: 380px) {
+      @content;
+    }
+  } @else if $point == smallmobile {
+    @media (min-width: 320px) {
+      @content;
+    }
+  } 
+}
+
+
+@mixin fondo-gradiente {
+  background: linear-gradient(to right, #D3ED14, #15E2B6);
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+@mixin fondo-hover {
+  background-image: $gradiente-title;
+  color: black;
+}
+
+@mixin espacio-section {
+  border-top: 1px solid white;
+  padding-top: 40px;
+  margin-bottom: 50px;
+}

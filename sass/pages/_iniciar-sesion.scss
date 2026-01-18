@@ -1,0 +1,101 @@
+main.login {
+    padding-bottom: 10%;
+    padding-top: 10%;
+    margin-bottom: 57%;
+
+    @include breakpoint(tablet) {
+        margin-bottom: 0;
+    }
+
+    h1 {
+        margin-bottom: 10%;
+
+        @include breakpoint(tablet) {
+            text-align: center;
+        }
+    }
+
+    form {
+
+        @include breakpoint(tablet) {
+            margin-left: 13%;
+            margin-right: 13%;
+            border: 2px solid white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0px 0px 15px gray;
+        }
+
+        @include breakpoint(desktop) {
+            margin-left: 20%;
+            margin-right: 20%;
+            border: 2px solid white;
+            border-radius: 15px;
+            padding: 40px;
+            box-shadow: 0px 0px 15px gray;
+        }
+
+        p {
+            margin-bottom: 8%;
+            display: flex;
+            flex-direction: column;
+            
+            label {
+                color: rgb(236, 236, 236);
+                font-size: 18px;
+            }
+
+            input {
+                background-color: transparent;
+                border-style: none;
+                border-bottom: 1px solid white;
+                padding: 3px;
+                color: rgb(178, 178, 178);
+            }
+
+            ::placeholder {
+                color: rgb(178, 178, 178);
+            }
+        }
+
+        .buttons-send {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        button {
+            text-decoration: none;
+            @include fondo-gradiente;
+            padding: 10px 30px;
+            border-radius: 16px;
+        }
+
+        button:hover {
+            text-decoration: none;
+            color: black;
+            background: linear-gradient(to right, #D3ED14, #15E2B6);
+            -webkit-text-fill-color: black;
+            padding: 10px 30px;
+            border-radius: 16px;
+            cursor: pointer;
+        }
+
+        #rs {
+            text-decoration: none;
+            @include fondo-gradiente;
+            padding: 10px 30px;
+            border-radius: 16px;
+        }
+
+        #rs:hover {
+            text-decoration: none;
+            color: black;
+            background: linear-gradient(to right, #D3ED14, #15E2B6);
+            -webkit-text-fill-color: black;
+            padding: 10px 30px;
+            border-radius: 16px;
+            cursor: pointer;
+        }
+    }
+
+}

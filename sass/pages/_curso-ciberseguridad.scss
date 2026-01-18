@@ -1,0 +1,60 @@
+main.curso-ciberseguridad {
+
+    section.hero-ciberseguridad {
+        margin-top: 10%;
+        margin-bottom: 10%;
+        text-align: center;
+
+        @include breakpoint(tablet) {
+            background-image: url("../../img/cursos/ciberseguridad/ciberseguridad-tablet.jpg");
+            background-repeat: no-repeat;
+            background-size: 43% 100%;
+            background-position: top right;
+            text-align: start;
+            margin-bottom: 7%;
+        }
+
+        @include breakpoint(desktop) {
+            margin-left: 9%;
+            margin-right: 9%;
+        }
+
+        img, a, h1 {
+            margin-bottom: 15px;
+
+            @include breakpoint(tablet) {
+                max-width: 60%;
+                margin-bottom: 20px;
+            }
+        }
+
+        p {
+            margin-bottom: 20px; 
+
+            @include breakpoint(tablet) {
+                max-width: 50%;
+            }
+        }
+
+        img {
+            width: 80%;
+
+            @include breakpoint(tablet) {
+                display: none;
+            }
+        }
+    }
+
+    section.content-ciberseguridad {
+        margin-bottom: 7%;
+
+        @include breakpoint(desktop) {
+            margin-left: 9%;
+            margin-right: 9%;
+        }
+
+        p {
+            margin-bottom: 10px;
+        }
+    }
+}

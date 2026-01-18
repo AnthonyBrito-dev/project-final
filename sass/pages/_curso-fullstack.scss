@@ -1,0 +1,51 @@
+main.curso-dev-fullstack {
+
+    section.hero-dev-fullstack {
+        margin-top: 10%;
+        margin-bottom: 10%;
+        text-align: center;
+
+        @include breakpoint(tablet) {
+            background-image: url("../../img/cursos/Full-Stack/principal_fullstack.webp");
+            background-repeat: no-repeat;
+            background-size: 50%;
+            background-position: top right;
+            text-align: start;
+        }
+
+        @include breakpoint(desktop) {
+            margin-left: 9%;
+            margin-right: 9%;
+        }
+
+        p, img, a, h1 {
+            margin-bottom: 15px;
+
+            @include breakpoint(tablet) {
+                max-width: 45%;
+                margin-bottom: 20px;
+            }
+        }
+
+        img {
+            width: 80%;
+
+            @include breakpoint(tablet) {
+                display: none;
+            }
+        }
+    }
+
+    section.content-dev-fullstack {
+        margin-bottom: 7%;
+
+        @include breakpoint(desktop) {
+            margin-left: 9%;
+            margin-right: 9%;
+        }
+
+        p {
+            margin-bottom: 10px;
+        }
+    }
+}

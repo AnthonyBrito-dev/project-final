@@ -1,0 +1,317 @@
+main.index-page {
+
+    .hero {
+        margin-bottom: 50px;
+
+        @include breakpoint(tablet) {
+            display: grid;
+            grid-template-columns: repeat(8, 1fr);
+            grid-template-rows: repeat(8, 50px);
+        }
+
+        @include breakpoint(largedesktop) {
+            padding-top: 80px;
+            padding-bottom: 40px;
+            display: block;
+        }
+
+        img.img-mobile {
+            @include breakpoint(smallmobile) {
+                width: 100%;
+                top: 0;
+            }
+
+            @include breakpoint(tablet) {
+                display: none;
+            }
+
+            @include breakpoint(largedesktop) {
+                display: none;
+            }
+        }
+
+        img.img-desktop {
+            @include breakpoint(smallmobile) {
+                display: none;
+            }
+
+            @include breakpoint(tablet) {
+                display: grid;
+                max-width: 400px;
+                grid-column: 5 / span 2;
+                grid-row: 1 / span 3;
+                max-width: 25em;
+            }
+
+            @include breakpoint(largedesktop) {
+                display: flex;
+                position: absolute;
+                max-width: 600px;
+                top: 7%;
+                left: 50%;
+            }
+        }
+
+        h1 {
+            margin-top: 0px;
+            margin-bottom: 10px;
+
+            @include breakpoint(tablet) {
+                display: grid;
+                grid-column: 1 / span 5;
+                grid-row: 2 / span 3;
+                max-width: 500px;
+            }
+
+            @include breakpoint(largedesktop) {
+                max-width: 60%;
+                display: flex;
+            }
+        }
+
+        p {
+            margin-bottom: 30px;
+
+            @include breakpoint(tablet) {
+                display: grid;
+                padding-top: 20px;
+                grid-column: 1 / span 5;
+                grid-row: 4 / span 2;
+                max-width: 500px;
+            }
+
+            @include breakpoint(largedesktop) {
+                max-width: 50%;
+                margin-bottom: 80px;
+                display: flex;
+            }
+        }
+
+        .saber-mas {
+            @include breakpoint(tablet) {
+                display: grid;
+                grid-column: 1 / span 2;
+                grid-row: 7 / span 1;
+            }
+
+            @include breakpoint(largedesktop) {
+                display: inline;
+            }
+        }
+
+        .saber-mas:hover {
+            padding: 14px 34px;
+            transition: padding 0.3s ease;
+        }
+    }
+
+    section.quienes-somos {
+        @include espacio-section;
+
+        @include breakpoint(tablet) {
+            padding-left: 130px;
+            padding-right: 130px;
+            text-align: center;
+        }
+
+        @include breakpoint(largedesktop) {
+            padding-left: 330px;
+            padding-right: 330px;
+            text-align: center;
+        }
+
+
+        h2 {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        p {
+            margin-bottom: 30px;
+        }
+
+        .enlace-quienes-somos {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            a:hover {
+                transition: transform 0.6s ease;
+                transform: scale(1.1);
+            }
+        }
+    }
+
+    .ultimos-cursos {
+        @include espacio-section;
+
+        @include breakpoint(tablet) {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            grid-template-rows: 1fr 8fr;
+            gap: 0px 30px;
+        }
+
+        @include breakpoint(largedesktop) {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            grid-template-rows: 2fr 8fr 1fr;
+            gap: 0px 60px;
+        }
+
+        h2 {
+            text-align: center;
+
+            @include breakpoint(tablet) {
+                grid-row: 1 / span 1;
+                grid-column: 1 / span 2;
+            }
+        }
+
+        article:last-of-type {
+            padding-top: 60px;
+
+            @include breakpoint(tablet) {
+                padding-top: 0px;
+            }
+        }
+
+        article {
+            margin: 30px 0px;
+
+            @include breakpoint(tablet) {
+                grid-row: 2;
+                margin: 0;
+            }
+
+            @include breakpoint(largedesktop) {
+                grid-row: 2;
+            }
+
+            * {
+                margin-bottom: 20px;
+            }
+
+            h3 {
+                text-align: center;
+            }
+
+            img {
+                width: 100%;
+                max-height: 150px;
+                margin-bottom: 0px;
+                max-width: 400px;
+
+
+                @include breakpoint(largemobile) {
+                    width: 90%;
+                }
+
+                @include breakpoint(tablet) {
+                    width: 100%;
+                    max-width: 100%;
+                    max-height: 28%;
+                }
+
+                @include breakpoint(largedesktop) {
+                    max-height: 280px;
+                    height: 280px;
+                }
+            }
+
+            p {
+                margin-bottom: 40px;
+            }
+        }
+
+        div {
+            @include breakpoint(tablet) {
+                text-align: center;
+                margin-top: -60px;
+            }
+
+            @include breakpoint(largedesktop) {
+                margin-top: 30px;
+            }
+
+            a:hover {
+                padding: 14px 36px;
+                transition: padding 0.3s ease;
+            }
+        }
+    }
+
+    .noticias {
+        @include espacio-section;
+
+        @include breakpoint(tablet) {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 0.3fr 2fr;
+        }
+
+        h2 {
+            text-align: center;
+            grid-column: 1 / span 2;
+        }
+
+        article:first-child {
+            margin-top: 10px;
+
+            @include breakpoint(tablet) {
+                margin-top: 50px;
+            }
+        }
+
+        article {
+            margin: 60px 19px;
+            display: grid;
+            grid-template-columns: 40px 1fr;
+            grid-template-rows: 70px 1fr 80px;
+            align-items: center;
+            gap: 10px;
+
+            @include breakpoint(tablet) {
+                grid-row: 2;
+            }
+
+            svg {
+                fill: url(#Gradient1);
+                grid-column: 1 / span 1;
+            }
+            .stop1 {
+                stop-color: #D3ED14;
+            }
+            .stop2 {
+                stop-color: #15E2B6;
+            }
+
+            * {
+                margin-bottom: 10px;
+            }
+
+            h3 {
+                grid-column: 2 / span 1;
+
+                @include breakpoint(tablet) {
+                    font-size: 22px;
+                }
+
+                @include breakpoint(largedesktop) {
+                    font-size: 32px;
+                }
+            }
+
+            p {
+                grid-row: 2 / span 1;
+                grid-column: 1 / span 2;
+            }
+
+            a {
+                max-width: max-content;
+                grid-row: 3 / span 1;
+                grid-column: 1 / span 2;
+            }
+        }
+    }
+}
